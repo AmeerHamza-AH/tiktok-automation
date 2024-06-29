@@ -10,6 +10,8 @@ from colorama     import Fore, init; init()
 from datetime     import datetime
 from urllib.parse import unquote, quote
 
+import utils.transport
+import utils.session
 #from tls_client import Session
 
 
